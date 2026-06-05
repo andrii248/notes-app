@@ -1,0 +1,27 @@
+body {
+  background: #f4f7fb;
+  color: #1f2937;
+}
+
+.card {
+  border-radius: 1rem;
+}
+
+.note-card {
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.note-card:hover {
+  transform: translateY(-2px);
+}
+
+textarea {
+  resize: vertical;
+}
+
+.empty-state {
+  border: 2px dashed #d0d7e2;
+  background: #fbfcfe;
+}
